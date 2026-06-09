@@ -1,0 +1,34 @@
+#include <stdio.h>
+#include <math.h>
+
+/* This is a 
+   multi-line comment */
+int main() {
+    // Variable declarations
+    int a = 10;
+    float b = 3.14;
+    float result;
+    char op = '+';
+    
+    // Simple calculation
+    result = a + b * 2.5;
+    
+    printf("Initial result: %f\n", result);
+    
+    // Conditional statements
+    if (result > 20) {
+        result = result * 2;
+        printf("Result doubled: %f\n", result);
+    }
+    else {
+        result = result / 2;
+        printf("Result halved: %f\n", result);
+    }
+    
+    // Loop example
+    for (int i = 0; i < 5; i++) {
+        printf("Iteration %d: result = %f\n", i, result);
+    }
+    
+    return 0;
+}

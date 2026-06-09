@@ -1,0 +1,4 @@
+void main() {
+    char name[] = "Mahnoor";
+    printf("Hello, I am %s", name);
+}
